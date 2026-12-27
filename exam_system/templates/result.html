@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align:center; font-family:Arial;">
+
+<h2>Your Result 🎉</h2>
+
+<p><b>Score:</b> {{ score }} / {{ total }}</p>
+
+{% if status == "PASS" %}
+    <h3 style="color:green;">✅ PASS</h3>
+{% else %}
+    <h3 style="color:red;">❌FAIL</h3>
+{% endif %}
+
+<a href="/exam">Back To Login Page</a>
+
+</body>
+</html>

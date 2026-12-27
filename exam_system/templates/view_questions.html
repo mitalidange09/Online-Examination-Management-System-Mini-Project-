@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>All Questions</h2>
+
+{% for q in questions %}
+    <p><b>{{ q[1] }}</b></p>
+    <p>A) {{ q[2] }}</p>
+    <p>B) {{ q[3] }}</p>
+    <p>C) {{ q[4] }}</p>
+    <p>D) {{ q[5] }}</p>
+    <hr>
+{% endfor %}
+
+</body>
+</html>
